@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7ff">
+<title>JEEFlow · Study Planner</title>
+<meta name="description" content="Make a daily plan for JEE Main and Advanced. Organise Physics, Chemistry and Maths tasks, set reminders and track focus sessions.">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" href="assets/DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/summit.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#planner"><img src="assets/mark.svg" height="39" width="39" alt=""><span>JEE<span>Flow</span></span></a>
+<nav aria-label="Study planner" id="nav"></nav>
+<div class="account" id="account"></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<div id="menu" class="menu" hidden></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<section id="alerts" aria-live="polite"></section>
+<div id="toast" role="status" hidden></div>
+<noscript>Please turn on JavaScript to use your study planner.</noscript>
+</body>
+</html>
